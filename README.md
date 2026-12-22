@@ -317,3 +317,16 @@ PULSE Launcher requests zero sensitive permissions and requires no internet acce
 11. **MIUI / HyperOS Default Home & Task Stability**:
     - Excluded from recents (`android:excludeFromRecents="true"`, `android:taskAffinity=""`), ensuring RAM cleaners never terminate the launcher.
     - Integrated direct `RoleManager.ROLE_HOME` dialog and crash-protection watchdog.
+
+---
+
+## 🆓 Free alternative to paid tools
+
+PULSE Launcher is free to use. It replaces paid Android launcher upgrades with a lightweight, private home screen:
+
+| Paid tool | What people pay for | Free alternative in PULSE Launcher |
+| :--- | :--- | :--- |
+| **Nova Launcher Prime** | Paid unlock for gestures and customization | Free monochrome launcher with gestures, drawer sorting, icon packs and a customization studio |
+| **Niagara Launcher Pro** | Paid subscription for the minimal launcher | Free low-end-friendly launcher with a clean app drawer and no subscription |
+| **Smart Launcher Pro** | Paid launcher features and themes | Free lightweight home screen, search overlay and five-slot dock |
+| **AIO Launcher Pro** | Paid features for an information-focused launcher | Free offline launcher with zero network permissions and very low background CPU use |
