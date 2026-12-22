@@ -1,0 +1,12 @@
+# ART Baseline Profile rules for PULSE Launcher (AOT warm-up for Cortex-A55 / Android 16)
+HSPLorg/pulse/launcher/PulseApplication;->**(**)**
+HSPLorg/pulse/launcher/ui/MainActivity;->**(**)**
+HSPLorg/pulse/launcher/data/repository/AppIconCache;->**(**)**
+HSPLorg/pulse/launcher/data/repository/AppRepository;->**(**)**
+HSPLorg/pulse/launcher/data/repository/AppSearchMatcher;->**(**)**
+HSPLorg/pulse/launcher/data/preferences/PulsePreferencesRepository;->**(**)**
+HSPLorg/pulse/launcher/ui/home/HomeScreenKt;->**(**)**
+HSPLorg/pulse/launcher/ui/drawer/AppDrawerSheetKt;->**(**)**
+HSPLorg/pulse/launcher/ui/components/AppIconViewKt;->**(**)**
+HSPLorg/pulse/launcher/ui/components/PulseDesignSystemKt;->**(**)**
+HSPLorg/pulse/launcher/ui/theme/**;->**(**)**

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PULSE</string>
+    <string name="accessibility_service_description">PULSE Launcher Screen Lock Helper. Enables double-tap to lock screen without waking background services.</string>
+    <string name="accessibility_service_label">PULSE Screen Lock Service</string>
+</resources>
