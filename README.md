@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="PULSE — A quieter home screen." />
 
-[Install](#guide-1)　·　[Features](#guide-2)　·　[Benchmarks](#guide-3)
+[Visual tour](#tour)　·　[Install](#guide-1)　·　[Features](#guide-2)　·　[Benchmarks](#guide-3)
 
 # PULSE Launcher
 
@@ -12,6 +12,22 @@ Set PULSE as the Android home app, then try the monochrome drawer and fast searc
 <sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
+
+<a name="tour"></a>
+
+## Home, drawer and search
+
+<p align="center">
+<a href="screenshots/pulse_android14_17_home_clean.png"><img src="screenshots/pulse_android14_17_home_clean.png" width="31%" alt="PULSE home" /></a>
+<a href="screenshots/pulse_android14_17_drawer_clean.png"><img src="screenshots/pulse_android14_17_drawer_clean.png" width="31%" alt="PULSE drawer" /></a>
+<a href="screenshots/pulse_android14_17_search_clean.png"><img src="screenshots/pulse_android14_17_search_clean.png" width="31%" alt="PULSE search" /></a>
+</p>
+
+<sub>Original Android screenshots from the PULSE repository.</sub>
+
+1. Start at the clock and pinned apps on the home screen.
+2. Open the drawer to browse the monochrome app grid.
+3. Use search to narrow results by category.
 
 ## 1. Product Vision & Architecture Principles
 
