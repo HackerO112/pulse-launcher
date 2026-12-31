@@ -1,13 +1,15 @@
+<img src=".github/readme-cover.svg" width="100%" alt="PULSE — A quieter home screen." />
+
+[Install](#guide-1)　·　[Features](#guide-2)　·　[Benchmarks](#guide-3)
+
 # PULSE Launcher
-## Original Ultra-Lightweight Android Launcher for Entry-Level Hardware
 
-[![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B%20(API%2026--35)-black.svg)](https://android.com)
-[![Architecture](https://img.shields.io/badge/Architecture-ARM64%20%7C%20x86__64-black.svg)](https://android.com)
-[![Target](https://img.shields.io/badge/Hardware-3GB%20RAM%20%7C%20Unisoc-black.svg)](https://android.com)
-[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline%20%7C%20Zero%20Network-black.svg)](https://android.com)
-[![License](https://img.shields.io/badge/Design-Nothing--Inspired%20Monochrome-black.svg)](https://android.com)
+Set PULSE as the Android home app, then try the monochrome drawer and fast search. The design notes explain how the launcher handles icons, gestures and limited device resources.
 
-**PULSE Launcher** is a genuine, installable Android HOME launcher replacement engineered from first principles for performance-constrained and battery-sensitive Android hardware. Designed specifically to excel on entry-level hardware (such as Unisoc octa-core processors with 3 GB RAM and 64 GB internal storage running Android 8.0 Oreo through Android 15), PULSE delivers a minimalist monochrome visual identity inspired by Nothing OS, pairing geometric discipline, dot-matrix visual accents, and instant offline discovery with zero background CPU drain.
+> **Choose a first layout**  
+> Start with the default icons. Try the drawer sort options before customizing gestures or adding an icon pack.
+
+<sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
 
 ---
 
@@ -126,6 +128,8 @@ launcher/
 
 ---
 
+<a name="guide-2"></a>
+
 ## 4. Key Features & Implementation Details
 
 ### A. Pure Abstraction Home
@@ -176,6 +180,8 @@ A dedicated settings suite with five functional categories:
 5. **System Integration**: One-click shortcut to Android Default Home App settings; Wallpaper picker; Hardware architecture inspector; Factory reset settings.
 
 ---
+
+<a name="guide-3"></a>
 
 ## 5. Performance Benchmarks & Testing Report
 
@@ -228,6 +234,8 @@ Previously measured on `org.pulse.launcher.debug`:
 - [x] Release APK signature verification (`apksigner verify` with v2 scheme): **SUCCESS**
 
 ---
+
+<a name="guide-1"></a>
 
 ## 6. Installation & Default Home Setup
 
